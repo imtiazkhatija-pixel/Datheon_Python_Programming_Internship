@@ -8,7 +8,7 @@ These projects demonstrate practical Python programming concepts, problem-solvin
 
 | File | Project | Main Python concepts |
 |---|---|---|
-| `Hangman GUI Game` | Terminal Hangman game | `random`,A graphical word-guessing game with different categories. , conditions |
+| `hangman_gui.py` | Terminal Hangman game | `random`,A graphical word-guessing game with different categories. , conditions |
 | `portfolio.py` | Investment portfolio tracker | dictionaries, calculations, `csv`, file handling |
 | `organizer.py` | Desktop file organizer | `pathlib`, `shutil`, exceptions, logging |
 | `chatbot.py` | Rule-based FAQ chatbot | `json`, regular expressions, functions |
